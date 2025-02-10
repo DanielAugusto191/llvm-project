@@ -57,7 +57,7 @@ using namespace CodeGen;
 namespace clang {
 // TODO: Introduce frontend options to enabled per sanitizers, similar to
 // `fsanitize-trap`.
-llvm::cl::opt<bool> ClSanitizeGuardChecks(
+static llvm::cl::opt<bool> ClSanitizeGuardChecks(
     "ubsan-guard-checks", llvm::cl::Optional,
     llvm::cl::desc("Guard UBSAN checks with `llvm.allow.ubsan.check()`."));
 } // namespace clang

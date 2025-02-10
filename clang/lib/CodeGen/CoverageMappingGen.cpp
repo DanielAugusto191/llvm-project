@@ -30,7 +30,7 @@
 #define COVMAP_V3
 
 namespace llvm {
-cl::opt<bool>
+static cl::opt<bool>
     EnableSingleByteCoverage("enable-single-byte-coverage",
                              llvm::cl::ZeroOrMore,
                              llvm::cl::desc("Enable single byte coverage"),
@@ -44,7 +44,7 @@ static llvm::cl::opt<bool> EmptyLineCommentCoverage(
     llvm::cl::init(true), llvm::cl::Hidden);
 
 namespace llvm::coverage {
-cl::opt<bool> SystemHeadersCoverage(
+static cl::opt<bool> SystemHeadersCoverage(
     "system-headers-coverage",
     cl::desc("Enable collecting coverage from system headers"), cl::init(false),
     cl::Hidden);
