@@ -82,8 +82,8 @@ static cl::opt<std::string>
           cl::init("llvm"), cl::cat(ClangMoveCategory));
 
 static cl::opt<bool> Dump("dump_result",
-                   cl::desc("Dump results in JSON format to stdout."),
-                   cl::cat(ClangMoveCategory));
+                          cl::desc("Dump results in JSON format to stdout."),
+                          cl::cat(ClangMoveCategory));
 
 static cl::opt<bool> DumpDecls(
     "dump_decls",

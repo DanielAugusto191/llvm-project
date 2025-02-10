@@ -95,22 +95,22 @@ static cl::opt<DatabaseFormatTy> DatabaseFormat(
     cl::init(yaml), cl::cat(IncludeFixerCategory));
 
 static cl::opt<std::string> Input("input",
-                           cl::desc("String to initialize the database"),
-                           cl::cat(IncludeFixerCategory));
+                                  cl::desc("String to initialize the database"),
+                                  cl::cat(IncludeFixerCategory));
 
 static cl::opt<std::string>
     QuerySymbol("query-symbol",
-                 cl::desc("Query a given symbol (e.g. \"a::b::foo\") in\n"
-                          "database directly without parsing the file."),
-                 cl::cat(IncludeFixerCategory));
+                cl::desc("Query a given symbol (e.g. \"a::b::foo\") in\n"
+                         "database directly without parsing the file."),
+                cl::cat(IncludeFixerCategory));
 
 static cl::opt<bool>
     MinimizeIncludePaths("minimize-paths",
                          cl::desc("Whether to minimize added include paths"),
                          cl::init(true), cl::cat(IncludeFixerCategory));
 
-static cl::opt<bool> Quiet("q", cl::desc("Reduce terminal output"), cl::init(false),
-                    cl::cat(IncludeFixerCategory));
+static cl::opt<bool> Quiet("q", cl::desc("Reduce terminal output"),
+                           cl::init(false), cl::cat(IncludeFixerCategory));
 
 static cl::opt<bool>
     STDINMode("stdin",

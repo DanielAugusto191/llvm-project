@@ -60,10 +60,12 @@ awaits gRPC lookup requests from the client.
 )";
 
 static llvm::cl::opt<std::string> IndexPath(llvm::cl::desc("<INDEX FILE>"),
-                                     llvm::cl::Positional, llvm::cl::Required);
+                                            llvm::cl::Positional,
+                                            llvm::cl::Required);
 
 static llvm::cl::opt<std::string> IndexRoot(llvm::cl::desc("<PROJECT ROOT>"),
-                                     llvm::cl::Positional, llvm::cl::Required);
+                                            llvm::cl::Positional,
+                                            llvm::cl::Required);
 
 static llvm::cl::opt<Logger::Level> LogLevel{
     "log",
